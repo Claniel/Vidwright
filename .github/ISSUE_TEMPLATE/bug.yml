@@ -1,0 +1,22 @@
+name: Bug report
+description: Something did not work or the video looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you ran, what you expected and what you got. A frame from `vidwright preview` helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: shots
+    attributes:
+      label: Shot list (remove anything private)
+      render: json
+  - type: input
+    id: env
+    attributes:
+      label: OS, Python version and `vidwright --version`
+    validations:
+      required: true

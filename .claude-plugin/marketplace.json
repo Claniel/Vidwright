@@ -1,0 +1,15 @@
+{
+  "name": "claniel",
+  "owner": { "name": "Claniel", "url": "https://github.com/Claniel" },
+  "description": "Free, local tools by Claniel.",
+  "plugins": [
+    {
+      "name": "vidwright",
+      "source": "./",
+      "description": "Turn any website into a launch video, and long videos into shorts. Local and free.",
+      "version": "0.1.0",
+      "category": "media",
+      "tags": ["video", "tiktok", "shorts", "demo", "captions", "tts"]
+    }
+  ]
+}

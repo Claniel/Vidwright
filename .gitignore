@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.venv/
+*.vidwright/
+vidwright-inspect/
+examples/**/*.mp4
+examples/**/*.png
+examples/**/*.wav
+shorts/

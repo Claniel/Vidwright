@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tiny Todo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%236c5ce7'/%3E%3C/svg%3E">
+<style>
+  body { margin: 0; font: 18px/1.5 system-ui, sans-serif; background: #f6f5ff; color: #1d1b2f; }
+  header { padding: 48px 40px 24px; }
+  h1 { font-size: 46px; margin: 0 0 8px; }
+  .card { margin: 0 40px 28px; padding: 24px; background: #fff; border-radius: 16px; box-shadow: 0 6px 24px #0001; }
+  input { font: inherit; padding: 10px 14px; border: 2px solid #ddd; border-radius: 10px; width: 60%; }
+  button { font: inherit; padding: 10px 18px; border: 0; border-radius: 10px; background: #6c5ce7; color: #fff; cursor: pointer; }
+  li { padding: 6px 0; }
+  #stats { height: 900px; }
+</style>
+</head>
+<body>
+  <header><h1 id="title">Tiny Todo</h1><p>The smallest todo list on the internet.</p></header>
+  <section class="card" id="add">
+    <input id="new" placeholder="What needs doing?"> <button id="go">Add</button>
+    <ul id="list"><li>Water the plants</li></ul>
+  </section>
+  <section class="card" id="stats"><h2>Stats</h2><p id="count">1 task</p></section>
+  <script>
+    document.getElementById('go').addEventListener('click', () => {
+      const v = document.getElementById('new').value.trim(); if (!v) return;
+      const li = document.createElement('li'); li.textContent = v; document.getElementById('list').append(li);
+      document.getElementById('new').value = '';
+      const n = document.querySelectorAll('#list li').length; document.getElementById('count').textContent = n + ' tasks';
+    });
+  </script>
+</body>
+</html>

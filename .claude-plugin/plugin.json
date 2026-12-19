@@ -1,0 +1,10 @@
+{
+  "name": "vidwright",
+  "version": "0.1.0",
+  "description": "Turn any website into a launch video (screen recording with smooth zoom, free AI voice-over, word-by-word captions) and cut long videos into shorts. Local and free.",
+  "author": { "name": "Claniel", "url": "https://github.com/Claniel" },
+  "homepage": "https://github.com/Claniel/Vidwright",
+  "repository": "https://github.com/Claniel/Vidwright",
+  "license": "MIT",
+  "keywords": ["video", "demo video", "promo", "tiktok", "shorts", "reels", "captions", "text to speech", "screen recording", "playwright"]
+}
