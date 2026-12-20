@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,12 +7,12 @@ name = "vidwright"
 version = "0.1.0"
 description = "Turn any website into a launch video: screen recording with smooth zoom, free AI voice-over, word-by-word captions. Plus long video to shorts. Local and free."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "Claniel" }]
 keywords = ["video", "demo video", "product demo", "screen recording", "tiktok", "shorts", "reels", "captions", "text to speech", "claude code", "agent skills", "playwright"]
 classifiers = [
-  "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Topic :: Multimedia :: Video",
   "Environment :: Console",
@@ -35,8 +35,10 @@ dev = ["pytest>=8", "pyyaml>=6"]
 vidwright = "vidwright.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/Claniel/Vidwright"
+Homepage = "https://claniel.github.io/Vidwright/"
+Source = "https://github.com/Claniel/Vidwright"
 Issues = "https://github.com/Claniel/Vidwright/issues"
+Changelog = "https://github.com/Claniel/Vidwright/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]
